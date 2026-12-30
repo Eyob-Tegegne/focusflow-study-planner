@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="26" fill="#0a100e"/>
+  <!-- Graduation cap -->
+  <polygon points="64,26 112,48 64,70 16,48" fill="#2dbd91"/>
+  <path d="M38 58 L38 82 C38 94 90 94 90 82 L90 58 L64 70 Z" fill="#116b50"/>
+  <line x1="112" y1="48" x2="112" y2="76" stroke="#36d3a2" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="112" cy="82" r="6" fill="#36d3a2"/>
+  <!-- Gown V -->
+  <path d="M48 100 L64 112 L80 100 L80 108 L64 120 L48 108 Z" fill="#f1f5f3"/>
+</svg>

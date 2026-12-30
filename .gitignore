@@ -1,0 +1,26 @@
+# Dependencies and build output
+node_modules/
+dist/
+build/
+
+# Local environment and secrets. Never commit private keys
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Archives and backups
+*.zip
+focusflow-backup-*.json
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Note: config.js is intentionally NOT ignored. It contains the
+# Supabase Project URL and publishable key, which are public by
+# design and protected by Row Level Security. Never put a
+# secret key or any password in config.js.
